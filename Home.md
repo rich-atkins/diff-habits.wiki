@@ -1,0 +1,3 @@
+Welcome to the diff-habits wiki!
+
+diff-habits is the content-reading sibling of git-habits: it walks `git log -p` **added lines** and counts constructs that git metadata cannot see. It depends on git-habits as a library (sharing its exclusion rules) rather than forking it, so git-habits keeps its provable "never reads your source" guarantee while this tool deliberately crosses that line — locally only, emitting aggregates, never content.
